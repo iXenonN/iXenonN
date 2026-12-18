@@ -4,7 +4,7 @@
 *Recently Played:* Chamber of Reflection -->
 
 <!-- GIT HEADER -->
-<img src="https://github.com/iXenonN/iXenonN/blob/main/headerGT.png">
+<img src="https://cdn.jsdelivr.net/gh/iXenonN/iXenonN@main/headerGT.png">
 
 # 💫 About Me:
 🔭 I’m currently working on few cool projects<br>👯 I’m looking to collaborate on ai and computer vision projects <br>🤝 I’m looking for help with anything that can make me better<br>🌱 I’m currently learning GoLang<br>💬 Ask me about computer vision programming<br>⚡ Fun fact there are 26.9 million developers in the world
